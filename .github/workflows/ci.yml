@@ -100,7 +100,7 @@ jobs:
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
       - name: Build Docker image
-        run: docker build -t $DOCKER_IMAGE_NAME .
+        run: docker build --pull -t $DOCKER_IMAGE_NAME .
 
       - name: Show image details
         run: docker images $DOCKER_IMAGE_NAME
