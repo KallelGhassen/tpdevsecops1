@@ -194,6 +194,7 @@ jobs:
 
       # ============================================================
       # 8. PUBLICATION - Docker Hub (push vers main uniquement)
+      # 8. PUBLICATION - Docker Hub (push vers main uniquement)
       # ============================================================
       - name: Push Docker image
         if: github.event_name == 'push'
